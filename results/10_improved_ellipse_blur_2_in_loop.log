@@ -1,0 +1,38 @@
+environment env-v1.1, vision cf5c64c
+environment env-v1.1, vision cf5c64c
+22:43:40 [1/4] improved_blur_2_D1_s0: OK 41.0 s
+22:44:27 [1/4] improved_blur_2_D2_s0: OK 45.3 s
+22:49:00 [2/4] improved_blur_2_D3_s0: OK 66.1 s
+[WARN] [1798058948.472933996] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 2.7: trying again
+[WARN] [1798058954.677879448] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.3: trying again
+22:53:45 [2/4] improved_blur_2_D4_s0: OK 155.4 s
+[WARN] [1798059230.340655260] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.2: trying again
+[WARN] [1798059235.221047827] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.6: trying again
+23:03:20 [3/4] improved_blur_2_D6_s0: FAILED r1:phase2_timeout
+23:05:23 [3/4] improved_blur_2_D5_s0: FAILED r2:phase2_timeout
+23:17:26 [4/4] improved_blur_2_D8_s0: FAILED r1:phase2_timeout
+
+2/4 trials succeeded (50 %), safety_ok in 4/4
+task time: mean 98.2 s, min 41.0, max 155.4
+  improved_blur_2_D5_s0: r2:phase2_timeout
+  improved_blur_2_D8_s0: r1:phase2_timeout
+23:18:11 [4/4] improved_blur_2_D7_s0: FAILED r2:phase2_timeout
+
+2/4 trials succeeded (50 %), safety_ok in 4/4
+task time: mean 55.7 s, min 45.3, max 66.1
+  improved_blur_2_D6_s0: r1:phase2_timeout
+  improved_blur_2_D7_s0: r2:phase2_timeout
+CHECK: nothing suspicious
+
+4/8 trials succeeded, safety_ok in 8/8
+              ok    time
+condition blur_2  blur_2
+pose_id                 
+D1           1.0   41.04
+D2           1.0   45.31
+D3           1.0   66.11
+D4           1.0  155.43
+D5           0.0     NaN
+D6           0.0     NaN
+D7           0.0     NaN
+D8           0.0     NaN

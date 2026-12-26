@@ -1,0 +1,38 @@
+environment env-v1.1, vision cf5c64c
+environment env-v1.1, vision cf5c64c
+22:24:29 [1/4] improved_noise_3_D1_s0: OK 41.2 s
+22:25:04 [1/4] improved_noise_3_D2_s0: OK 45.4 s
+22:28:38 [2/4] improved_noise_3_D3_s0: OK 62.0 s
+[WARN] [1798057723.912713608] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 0.7: trying again
+22:28:48 [2/4] improved_noise_3_D4_s0: OK 72.9 s
+[WARN] [1798057728.934030103] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.3: trying again
+[WARN] [1798057733.581108220] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 0.6: trying again
+[WARN] [1798057739.165183235] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.3: trying again
+22:34:14 [3/4] improved_noise_3_D5_s0: OK 88.4 s
+[WARN] [1798058059.363934946] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 0.7: trying again
+[WARN] [1798058064.418101289] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.3: trying again
+22:35:40 [3/4] improved_noise_3_D6_s0: OK 113.8 s
+[WARN] [1798058145.917156875] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.8: trying again
+[WARN] [1798058150.814901389] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.8: trying again
+22:40:03 [4/4] improved_noise_3_D8_s0: OK 92.7 s
+
+4/4 trials succeeded (100 %), safety_ok in 4/4
+task time: mean 73.8 s, min 41.2, max 92.7
+22:40:49 [4/4] improved_noise_3_D7_s0: OK 88.9 s
+
+4/4 trials succeeded (100 %), safety_ok in 4/4
+task time: mean 77.5 s, min 45.4, max 113.8
+CHECK: nothing suspicious
+
+8/8 trials succeeded, safety_ok in 8/8
+               ok    time
+condition noise_3 noise_3
+pose_id                  
+D1            1.0   41.17
+D2            1.0   45.38
+D3            1.0   61.98
+D4            1.0   72.92
+D5            1.0   88.44
+D6            1.0  113.84
+D7            1.0   88.90
+D8            1.0   92.71

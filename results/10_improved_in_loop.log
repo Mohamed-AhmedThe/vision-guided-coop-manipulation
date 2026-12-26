@@ -1,0 +1,93 @@
+environment env-v1.1, vision 1e27dbf
+environment env-v1.1, vision 1e27dbf
+23:22:48 [1/16] improved_dim_2_D1_s0: OK 41.3 s
+23:23:20 [1/16] improved_dim_2_D2_s0: OK 45.6 s
+[WARN] [1798061005.854297014] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 3.5: trying again
+[WARN] [1798061010.585480015] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.6: trying again
+23:27:14 [2/16] improved_dim_2_D3_s0: OK 62.0 s
+23:27:19 [2/16] improved_dim_2_D4_s0: OK 72.9 s
+[WARN] [1798061239.542406686] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.5: trying again
+[WARN] [1798061244.305514322] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 0.6: trying again
+[WARN] [1798061244.549667705] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.7: trying again
+[WARN] [1798061249.539797699] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.3: trying again
+23:33:02 [3/16] improved_dim_2_D5_s0: OK 88.6 s
+[WARN] [1798061588.017660055] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 2.6: trying again
+[WARN] [1798061594.732236971] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.1: trying again
+23:36:49 [3/16] improved_dim_2_D6_s0: OK 148.0 s
+[WARN] [1798061815.004913843] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.9: trying again
+[WARN] [1798061820.437021461] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.9: trying again
+23:39:53 [4/16] improved_dim_2_D8_s0: OK 94.7 s
+[WARN] [1798061999.143540796] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 3.3: trying again
+[WARN] [1798062005.050769417] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.5: trying again
+23:42:48 [5/16] improved_noise_2_D1_s0: OK 41.3 s
+23:43:18 [4/16] improved_dim_2_D7_s0: OK 89.2 s
+23:46:21 [5/16] improved_noise_2_D2_s0: OK 45.6 s
+23:47:55 [6/16] improved_noise_2_D4_s0: OK 72.9 s
+[WARN] [1798062482.789935054] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.8: trying again
+[WARN] [1798062489.142931342] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.8: trying again
+23:50:41 [6/16] improved_noise_2_D3_s0: OK 62.0 s
+[WARN] [1798062648.824217805] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 0.5: trying again
+23:54:47 [7/16] improved_noise_2_D5_s0: OK 88.5 s
+[WARN] [1798062894.480417360] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 3.0: trying again
+[WARN] [1798062902.289424718] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.3: trying again
+23:59:06 [7/16] improved_noise_2_D6_s0: OK 108.8 s
+[WARN] [1798063154.054433218] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.6: trying again
+[WARN] [1798063161.946383394] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.7: trying again
+00:02:35 [8/16] improved_noise_2_D8_s0: OK 92.6 s
+environment env-v1.1, vision 1e27dbf
+00:05:17 [9/16] improved_noise_3_D1_s0: OK 41.3 s
+00:06:51 [8/16] improved_noise_2_D7_s0: OK 89.0 s
+environment env-v1.1, vision 1e27dbf
+00:09:28 [10/16] improved_noise_3_D4_s0: OK 72.9 s
+[WARN] [1798063773.588269408] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 0.6: trying again
+[WARN] [1798063778.749586157] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.3: trying again
+00:09:55 [9/16] improved_noise_3_D2_s0: OK 45.6 s
+00:13:48 [10/16] improved_noise_3_D3_s0: OK 62.0 s
+[WARN] [1798064033.550972736] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.5: trying again
+[WARN] [1798064038.988864207] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.7: trying again
+00:14:52 [11/16] improved_noise_3_D5_s0: OK 88.4 s
+[WARN] [1798064097.336381097] [task]: reset off by (mm) r1 0.1, r2 0.0, cylinder 3.5: trying again
+[WARN] [1798064102.414833089] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.5: trying again
+00:20:29 [12/16] improved_noise_3_D8_s0: OK 92.6 s
+[WARN] [1798064435.397416170] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 3.4: trying again
+[WARN] [1798064441.504355767] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.5: trying again
+00:21:55 [11/16] improved_noise_3_D6_s0: OK 113.8 s
+[WARN] [1798064521.072453477] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.7: trying again
+[WARN] [1798064527.454094184] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.8: trying again
+00:23:16 [13/16] improved_blur_2_D1_s0: OK 41.4 s
+00:27:41 [12/16] improved_noise_3_D7_s0: OK 89.2 s
+00:30:50 [13/16] improved_blur_2_D2_s0: OK 45.5 s
+00:32:49 [14/16] improved_blur_2_D4_s0: OK 147.9 s
+[WARN] [1798065176.458820561] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.4: trying again
+[WARN] [1798065183.706962552] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.6: trying again
+00:35:57 [14/16] improved_blur_2_D3_s0: OK 66.8 s
+[WARN] [1798065365.027500452] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 0.7: trying again
+[WARN] [1798065372.306092510] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.3: trying again
+00:45:17 [15/16] improved_blur_2_D5_s0: FAILED r1:phase2_timeout
+00:52:37 [15/16] improved_blur_2_D6_s0: FAILED r2:phase2_timeout
+00:58:13 [16/16] improved_blur_2_D8_s0: FAILED r1:phase2_timeout
+
+14/16 trials succeeded (88 %), safety_ok in 16/16
+task time: mean 76.9 s, min 41.3, max 147.9
+  improved_blur_2_D5_s0: r1:phase2_timeout
+  improved_blur_2_D8_s0: r1:phase2_timeout
+01:04:00 [16/16] improved_blur_2_D7_s0: FAILED r2:phase2_timeout
+
+14/16 trials succeeded (88 %), safety_ok in 16/16
+task time: mean 76.6 s, min 45.5, max 148.0
+  improved_blur_2_D6_s0: r2:phase2_timeout
+  improved_blur_2_D7_s0: r2:phase2_timeout
+CHECK: nothing suspicious
+
+28/32 trials succeeded, safety_ok in 32/32
+              ok                          time                        
+condition blur_2 dim_2 noise_2 noise_3  blur_2   dim_2 noise_2 noise_3
+pose_id                                                               
+D1           1.0   1.0     1.0     1.0   41.38   41.30   41.31   41.31
+D2           1.0   1.0     1.0     1.0   45.51   45.56   45.58   45.58
+D3           1.0   1.0     1.0     1.0   66.84   61.97   61.97   61.97
+D4           1.0   1.0     1.0     1.0  147.90   72.90   72.91   72.90
+D5           0.0   1.0     1.0     1.0     NaN   88.58   88.46   88.44
+D6           0.0   1.0     1.0     1.0     NaN  148.05  108.77  113.77
+D7           0.0   1.0     1.0     1.0     NaN   89.16   88.98   89.18
+D8           0.0   1.0     1.0     1.0     NaN   94.71   92.57   92.58

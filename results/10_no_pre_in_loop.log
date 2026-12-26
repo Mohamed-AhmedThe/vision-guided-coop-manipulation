@@ -1,0 +1,38 @@
+environment env-v1.1, vision cf5c64c
+environment env-v1.1, vision cf5c64c
+22:04:45 [1/4] s10_no_pre_noise_2_D1_s0: OK 41.2 s
+22:05:22 [1/4] s10_no_pre_noise_2_D2_s0: OK 45.4 s
+22:09:00 [2/4] s10_no_pre_noise_2_D4_s0: OK 72.9 s
+22:09:04 [2/4] s10_no_pre_noise_2_D3_s0: OK 62.0 s
+[WARN] [1798056545.739933259] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 2.4: trying again
+[WARN] [1798056550.449353441] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.4: trying again
+[WARN] [1798056551.331459384] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.1: trying again
+[WARN] [1798056555.917793020] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.6: trying again
+22:14:36 [3/4] s10_no_pre_noise_2_D5_s0: OK 88.4 s
+[WARN] [1798056881.673845882] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 2.4: trying again
+[WARN] [1798056886.723337247] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.0: trying again
+22:15:59 [3/4] s10_no_pre_noise_2_D6_s0: OK 107.8 s
+[WARN] [1798056964.837112094] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 0.7: trying again
+[WARN] [1798056970.152965227] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.3: trying again
+22:20:28 [4/4] s10_no_pre_noise_2_D8_s0: OK 92.6 s
+
+4/4 trials succeeded (100 %), safety_ok in 4/4
+task time: mean 73.8 s, min 41.2, max 92.6
+22:21:25 [4/4] s10_no_pre_noise_2_D7_s0: OK 89.0 s
+
+4/4 trials succeeded (100 %), safety_ok in 4/4
+task time: mean 76.0 s, min 45.4, max 107.8
+CHECK: nothing suspicious
+
+8/8 trials succeeded, safety_ok in 8/8
+               ok    time
+condition noise_2 noise_2
+pose_id                  
+D1            1.0   41.18
+D2            1.0   45.36
+D3            1.0   61.97
+D4            1.0   72.91
+D5            1.0   88.44
+D6            1.0  107.78
+D7            1.0   88.98
+D8            1.0   92.65

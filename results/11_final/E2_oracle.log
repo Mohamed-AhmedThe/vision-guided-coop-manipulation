@@ -1,0 +1,16 @@
+environment env-v1.1, vision 390830d
+02:21:10 [1/5] oracle_nominal_fixed_s0: OK 51.8 s
+02:23:24 [2/5] oracle_nominal_fixed_s1: OK 50.3 s
+02:25:47 [3/5] oracle_nominal_fixed_s2: OK 51.3 s
+02:28:14 [4/5] oracle_nominal_fixed_s3: OK 51.6 s
+02:30:43 [5/5] oracle_nominal_fixed_s4: OK 50.8 s
+
+5/5 trials succeeded (100 %), safety_ok in 5/5
+task time: mean 51.2 s, min 50.3, max 51.8
+CHECK: nothing suspicious
+
+5/5 trials succeeded, safety_ok in 5/5
+               ok    time
+condition nominal nominal
+pose_id                  
+fixed         1.0   51.18

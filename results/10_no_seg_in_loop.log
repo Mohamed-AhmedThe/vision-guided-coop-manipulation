@@ -1,0 +1,42 @@
+environment env-v1.1, vision cf5c64c
+environment env-v1.1, vision cf5c64c
+21:42:13 [1/4] s10_no_seg_dim_1_D1_s0: FAILED r2:missed_grasp
+[WARN] [1798054938.648988606] [task]: reset off by (mm) r1 0.1, r2 0.0, cylinder 6.2: trying again
+21:43:55 [1/4] s10_no_seg_dim_1_D2_s0: OK 45.4 s
+[WARN] [1798055041.078053705] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 2.6: trying again
+[WARN] [1798055046.055293847] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.2: trying again
+21:46:45 [2/4] s10_no_seg_dim_1_D4_s0: OK 72.9 s
+[WARN] [1798055211.406044350] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 2.2: trying again
+[WARN] [1798055217.535543624] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.0: trying again
+21:48:27 [2/4] s10_no_seg_dim_1_D3_s0: OK 62.0 s
+[WARN] [1798055313.727896223] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.9: trying again
+[WARN] [1798055319.553481532] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.8: trying again
+21:52:46 [3/4] s10_no_seg_dim_1_D5_s0: OK 88.4 s
+[WARN] [1798055571.587565859] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.7: trying again
+[WARN] [1798055577.701793179] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.7: trying again
+21:56:55 [3/4] s10_no_seg_dim_1_D6_s0: OK 112.6 s
+[WARN] [1798055820.513891823] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.6: trying again
+[WARN] [1798055826.010886432] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.7: trying again
+21:58:47 [4/4] s10_no_seg_dim_1_D8_s0: OK 92.6 s
+
+3/4 trials succeeded (75 %), safety_ok in 4/4
+task time: mean 84.6 s, min 72.9, max 92.6
+  s10_no_seg_dim_1_D1_s0: r2:missed_grasp
+22:01:46 [4/4] s10_no_seg_dim_1_D7_s0: OK 88.7 s
+
+4/4 trials succeeded (100 %), safety_ok in 4/4
+task time: mean 77.2 s, min 45.4, max 112.6
+CHECK: nothing suspicious
+
+7/8 trials succeeded, safety_ok in 8/8
+             ok    time
+condition dim_1   dim_1
+pose_id                
+D1          0.0     NaN
+D2          1.0   45.38
+D3          1.0   61.98
+D4          1.0   72.91
+D5          1.0   88.44
+D6          1.0  112.65
+D7          1.0   88.71
+D8          1.0   92.58

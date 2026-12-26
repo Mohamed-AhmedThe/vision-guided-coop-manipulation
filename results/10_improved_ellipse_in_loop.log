@@ -1,0 +1,96 @@
+environment env-v1.1, vision cf5c64c
+environment env-v1.1, vision cf5c64c
+19:35:49 [1/16] improved_nominal_D1_s0: OK 41.2 s
+19:36:23 [1/16] improved_nominal_D2_s0: OK 45.5 s
+19:40:40 [2/16] improved_nominal_D3_s0: OK 62.0 s
+19:40:47 [2/16] improved_nominal_D4_s0: OK 72.9 s
+[WARN] [1798047649.507934049] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.4: trying again
+[WARN] [1798047658.128090536] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.7: trying again
+[WARN] [1798047659.948467162] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.7: trying again
+[WARN] [1798047666.505476271] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.8: trying again
+19:47:48 [3/16] improved_nominal_D5_s0: OK 88.4 s
+[WARN] [1798048075.427472171] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 2.7: trying again
+[WARN] [1798048082.045870279] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.2: trying again
+19:49:02 [3/16] improved_nominal_D6_s0: OK 107.8 s
+[WARN] [1798048147.517104528] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 0.6: trying again
+[WARN] [1798048153.015771410] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.3: trying again
+19:53:54 [4/16] improved_nominal_D8_s0: OK 92.6 s
+[WARN] [1798048440.055772724] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 2.3: trying again
+[WARN] [1798048445.966109273] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.0: trying again
+19:54:47 [4/16] improved_nominal_D7_s0: OK 88.3 s
+19:56:40 [5/16] improved_dim_1_D1_s0: OK 41.2 s
+19:57:38 [5/16] improved_dim_1_D2_s0: OK 45.4 s
+20:01:27 [6/16] improved_dim_1_D4_s0: OK 72.9 s
+[WARN] [1798048893.998986826] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.7: trying again
+[WARN] [1798048901.239006196] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.8: trying again
+20:01:47 [6/16] improved_dim_1_D3_s0: OK 62.0 s
+[WARN] [1798048913.660775709] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.6: trying again
+[WARN] [1798048920.113385674] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.7: trying again
+20:07:37 [7/16] improved_dim_1_D5_s0: OK 88.4 s
+20:09:35 [7/16] improved_dim_1_D6_s0: OK 112.5 s
+[WARN] [1798049383.051980092] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.7: trying again
+[WARN] [1798049391.501531147] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.7: trying again
+20:11:43 [8/16] improved_dim_1_D7_s0: FAILED r1:missed_grasp
+environment env-v1.1, vision cf5c64c
+20:13:47 [8/16] improved_dim_1_D8_s0: OK 92.6 s
+environment env-v1.1, vision cf5c64c
+20:14:55 [9/16] improved_dim_2_D2_s0: OK 45.4 s
+20:16:50 [9/16] improved_dim_2_D1_s0: OK 41.2 s
+20:18:44 [10/16] improved_dim_2_D3_s0: OK 62.0 s
+[WARN] [1798049929.442070012] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 2.7: trying again
+[WARN] [1798049934.528003521] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.2: trying again
+20:21:40 [10/16] improved_dim_2_D4_s0: OK 72.9 s
+[WARN] [1798050105.406808965] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 2.2: trying again
+[WARN] [1798050110.729089506] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.0: trying again
+20:27:59 [11/16] improved_dim_2_D5_s0: OK 88.6 s
+[WARN] [1798050484.992360756] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 2.6: trying again
+20:28:09 [11/16] improved_dim_2_D6_s0: OK 149.1 s
+[WARN] [1798050490.974515596] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.1: trying again
+[WARN] [1798050495.683835386] [task]: reset off by (mm) r1 0.0, r2 0.1, cylinder 1.4: trying again
+[WARN] [1798050502.340728921] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.6: trying again
+20:33:36 [12/16] improved_dim_2_D7_s0: OK 88.4 s
+20:35:07 [12/16] improved_dim_2_D8_s0: OK 94.4 s
+[WARN] [1798050917.044262169] [task]: reset off by (mm) r1 0.0, r2 0.1, cylinder 1.3: trying again
+[WARN] [1798050924.317585080] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.6: trying again
+20:36:52 [13/16] improved_noise_2_D2_s0: OK 45.4 s
+20:38:26 [13/16] improved_noise_2_D1_s0: OK 41.2 s
+20:40:45 [14/16] improved_noise_2_D3_s0: OK 62.0 s
+[WARN] [1798051252.617969285] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.6: trying again
+[WARN] [1798051259.928001256] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.7: trying again
+20:43:51 [14/16] improved_noise_2_D4_s0: OK 72.9 s
+[WARN] [1798051438.028916581] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 2.4: trying again
+[WARN] [1798051445.771661003] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.1: trying again
+20:49:00 [15/16] improved_noise_2_D6_s0: OK 109.0 s
+[WARN] [1798051750.876743035] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 1.7: trying again
+20:51:41 [16/16] improved_noise_2_D7_s0: FAILED r1:missed_grasp
+
+14/16 trials succeeded (88 %), safety_ok in 16/16
+task time: mean 77.5 s, min 45.4, max 149.1
+  improved_dim_1_D7_s0: r1:missed_grasp
+  improved_noise_2_D7_s0: r1:missed_grasp
+The following exception was never retrieved: cannot use Destroyable because destruction was requested
+The following exception was never retrieved: cannot use Destroyable because destruction was requested
+The following exception was never retrieved: cannot use Destroyable because destruction was requested
+The following exception was never retrieved: cannot use Destroyable because destruction was requested
+20:52:51 [15/16] improved_noise_2_D5_s0: OK 88.4 s
+[WARN] [1798051979.418763623] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 2.1: trying again
+[WARN] [1798051988.275398214] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.9: trying again
+21:00:23 [16/16] improved_noise_2_D8_s0: OK 92.6 s
+
+16/16 trials succeeded (100 %), safety_ok in 16/16
+task time: mean 73.9 s, min 41.2, max 94.4
+The following exception was never retrieved: cannot use Destroyable because destruction was requested
+CHECK: nothing suspicious
+
+30/32 trials succeeded, safety_ok in 32/32
+             ok                          time                        
+condition dim_1 dim_2 noise_2 nominal   dim_1   dim_2 noise_2 nominal
+pose_id                                                              
+D1          1.0   1.0     1.0     1.0   41.17   41.17   41.18   41.17
+D2          1.0   1.0     1.0     1.0   45.38   45.36   45.38   45.45
+D3          1.0   1.0     1.0     1.0   61.97   61.98   61.98   61.97
+D4          1.0   1.0     1.0     1.0   72.91   72.89   72.90   72.91
+D5          1.0   1.0     1.0     1.0   88.44   88.57   88.45   88.45
+D6          1.0   1.0     1.0     1.0  112.51  149.09  108.98  107.76
+D7          0.0   1.0     0.0     1.0     NaN   88.38     NaN   88.31
+D8          1.0   1.0     1.0     1.0   92.58   94.37   92.58   92.58
