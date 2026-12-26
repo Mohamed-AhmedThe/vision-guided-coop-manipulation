@@ -1,0 +1,31 @@
+environment env-v1.1, vision 390830d
+environment env-v1.1, vision 390830d
+02:49:13 [1/3] improved_nominal_T7_s0: OK 52.8 s
+02:51:42 [1/3] improved_nominal_T6_s0: OK 100.8 s
+[WARN] [1798073507.900182423] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 4.2: trying again
+[WARN] [1798073513.646005024] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.9: trying again
+02:54:31 [2/3] improved_nominal_T8_s0: OK 92.0 s
+[WARN] [1798073676.318880486] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 0.8: trying again
+[WARN] [1798073681.257894186] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 0.4: trying again
+02:57:29 [2/3] improved_nominal_T9_s0: OK 95.6 s
+02:59:46 [3/3] improved_nominal_T10_s0: OK 40.2 s
+
+3/3 trials succeeded (100 %), safety_ok in 3/3
+task time: mean 78.9 s, min 40.2, max 100.8
+The following exception was never retrieved: cannot use Destroyable because destruction was requested
+03:00:42 [3/3] improved_nominal_T11_s0: OK 106.0 s
+
+3/3 trials succeeded (100 %), safety_ok in 3/3
+task time: mean 83.6 s, min 52.8, max 106.0
+CHECK: nothing suspicious
+
+6/6 trials succeeded, safety_ok in 6/6
+               ok    time
+condition nominal nominal
+pose_id                  
+T10           1.0   40.16
+T11           1.0  106.03
+T6            1.0  100.84
+T7            1.0   52.84
+T8            1.0   91.96
+T9            1.0   95.58

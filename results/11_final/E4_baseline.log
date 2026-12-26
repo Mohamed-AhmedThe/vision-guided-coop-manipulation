@@ -1,0 +1,20 @@
+environment env-v1.1, vision 390830d
+03:18:54 [1/5] baseline_dim_1_fixed_s0: FAILED r2:missed_grasp
+03:26:37 [2/5] baseline_dim_2_fixed_s0: FAILED r2:phase1_timeout
+03:33:26 [3/5] baseline_noise_2_fixed_s0: OK 59.3 s
+[WARN] [1798076010.926833124] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 5.0: trying again
+[WARN] [1798076015.980846687] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 2.2: trying again
+03:35:49 [4/5] baseline_blur_2_fixed_s0: OK 51.8 s
+03:38:10 [5/5] baseline_blur_3_fixed_s0: OK 53.2 s
+
+3/5 trials succeeded (60 %), safety_ok in 5/5
+task time: mean 54.8 s, min 51.8, max 59.3
+  baseline_dim_1_fixed_s0: r2:missed_grasp
+  baseline_dim_2_fixed_s0: r2:phase1_timeout
+CHECK: nothing suspicious
+
+3/5 trials succeeded, safety_ok in 5/5
+              ok                              time                           
+condition blur_2 blur_3 dim_1 dim_2 noise_2 blur_2 blur_3 dim_1 dim_2 noise_2
+pose_id                                                                      
+fixed        1.0    1.0   0.0   0.0     1.0  51.77  53.18   NaN   NaN    59.3

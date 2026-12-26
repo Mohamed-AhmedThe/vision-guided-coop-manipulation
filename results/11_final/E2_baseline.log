@@ -1,0 +1,18 @@
+environment env-v1.1, vision 390830d
+01:57:35 [1/5] baseline_nominal_fixed_s0: OK 51.8 s
+01:59:44 [2/5] baseline_nominal_fixed_s1: OK 50.4 s
+02:02:03 [3/5] baseline_nominal_fixed_s2: OK 51.4 s
+[WARN] [1798070527.088874614] [task]: reset off by (mm) r1 0.1, r2 0.1, cylinder 2.5: trying again
+[WARN] [1798070531.766664346] [task]: reset off by (mm) r1 0.0, r2 0.0, cylinder 1.1: trying again
+02:04:23 [4/5] baseline_nominal_fixed_s3: OK 51.6 s
+02:06:33 [5/5] baseline_nominal_fixed_s4: OK 50.9 s
+
+5/5 trials succeeded (100 %), safety_ok in 5/5
+task time: mean 51.2 s, min 50.4, max 51.8
+CHECK: nothing suspicious
+
+5/5 trials succeeded, safety_ok in 5/5
+               ok    time
+condition nominal nominal
+pose_id                  
+fixed         1.0   51.23

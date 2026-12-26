@@ -1,0 +1,19 @@
+environment env-v1.1, vision 390830d
+03:40:54 [1/6] improved_dim_1_fixed_s0: OK 51.8 s
+03:43:20 [2/6] improved_dim_2_fixed_s0: OK 51.8 s
+03:45:46 [3/6] improved_noise_2_fixed_s0: OK 51.8 s
+03:48:16 [4/6] improved_noise_3_fixed_s0: OK 51.9 s
+03:50:46 [5/6] improved_blur_2_fixed_s0: OK 51.8 s
+03:54:41 [6/6] improved_blur_3_fixed_s0: OK 78.0 s
+
+6/6 trials succeeded (100 %), safety_ok in 6/6
+task time: mean 56.2 s, min 51.8, max 78.0
+CHECK: nothing suspicious
+
+6/6 trials succeeded, safety_ok in 6/6
+              ok                     ...   time                       
+condition blur_2 blur_3 dim_1 dim_2  ...  dim_1  dim_2 noise_2 noise_3
+pose_id                              ...                              
+fixed        1.0    1.0   1.0   1.0  ...  51.85  51.85   51.85   51.86
+
+[1 rows x 12 columns]
